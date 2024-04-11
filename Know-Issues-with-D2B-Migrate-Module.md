@@ -1,5 +1,11 @@
 ## Database Analysis
 
+### Download Available Projects
+
+This does not always download all available projects on the first try. You may need to run this 2-3 times to get all available modules.
+
+![image](https://github.com/backdrop-contrib/d2b_migrate/assets/3144571/2343e4d8-25f7-4969-a8ca-de4530ba0a49)
+
 ### Problematic Modules
 
 * Google Analytics - the project name for Drupal 7 was ``google_analytics`` and for Backdrop CMS it is ``googleanalytics``. For this reason, the Google Analytics module does not load properly during upgrade. You can download and upgrade this module after the upgrade is complete.
