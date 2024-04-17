@@ -2,6 +2,7 @@ This page is a collection of "issues" that you might encounter while progressing
 
 Please, help edit this page and add any issues you encountered using D2B, along with ideas on how to get around them.
 
+____
 
 ## Database Analysis
 
@@ -15,6 +16,7 @@ This does not always download all available projects on the first try. You may n
 
 * Google Analytics - the project name for Drupal 7 was ``google_analytics`` and for Backdrop CMS it is ``googleanalytics``. For this reason, the Google Analytics module does not load properly during upgrade. You can download and upgrade this module after the upgrade is complete.
 
+____
 
 ## Backup Files
 
@@ -22,6 +24,7 @@ This step may or may not work for you. We recommend simply copying the files dir
 
 ![image](https://github.com/backdrop-contrib/d2b_migrate/assets/3144571/f6580f39-b7c4-4613-8a98-d8bdafe82286)
 
+____
 
 ## Final Upgrade
 
