@@ -15,3 +15,9 @@ This does not always download all available projects on the first try. You may n
 This step may or may not work for you. We recommend simply copying the files directory from the Drupal 7 site to it's new location in Backdrop CMS and then skipping to the next step.
 
 ![image](https://github.com/backdrop-contrib/d2b_migrate/assets/3144571/f6580f39-b7c4-4613-8a98-d8bdafe82286)
+
+## Final Upgrade
+
+### Security notice: Backup and Migrate will not save backup files to the server because the destination directory is publicy accessible. 
+
+This problem is not specific to the D2B Migrate module, but is an issue with Backup and Migrate. This simply means that you need make sure the file permissions for your private files directory is not accessible to the public. On a Mac this can be edited through the Directory settings in the user interface. On Linux, I set my directory permissions to '750'.  
