@@ -20,4 +20,4 @@ This step may or may not work for you. We recommend simply copying the files dir
 
 ### Security notice: Backup and Migrate will not save backup files to the server because the destination directory is publicy accessible. 
 
-This problem is not specific to the D2B Migrate module, but is an issue with Backup and Migrate. This simply means that you need make sure the file permissions for your private files directory is not accessible to the public. On a Mac this can be edited through the Directory settings in the user interface. On Linux, I set my directory permissions to '750'.  
+This problem is not specific to the D2B Migrate module, but is an issue with Backup and Migrate. This simply means that you need make sure the file permissions for your private files directory is not accessible to the public. On a Mac this can be edited through the Directory settings in the user interface. On Linux, I used the command line (chmod) to set my directory permissions to '750'.  
