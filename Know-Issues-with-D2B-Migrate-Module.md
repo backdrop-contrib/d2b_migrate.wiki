@@ -1,3 +1,8 @@
+This page is a collection of "issues" that you might encounter while progressing through a Drupal to Backdrop upgrade, using this module. Not every issue you might encounter is specific to this module or even specific to the Backdrop upgrade process. Some issues might be specific to your operating system or the development tools you are using. 
+
+Please, help edit this page and add any issues you encountered using D2B, along with ideas on how to get around them.
+
+
 ## Database Analysis
 
 ### Download Available Projects
