@@ -10,15 +10,15 @@ A migration can be a good solution, because:
 - it can allow you to pick and choose the data that you wish to move from the old Drupal 7 site to your new Backdrop CMS site,
 - it allows you to make decisions about how to restructure that data, if necessary, during the migration.
 
-## How the D2B Migrate module works
-
-In fact, the D2B Migrate module does things differently. The D2B Migrate module basically helps you work through the process of deciding which modules and themes your Backdrop CMS site will need and it installs them. It then uses the Backup and Migrate module to import the entire Drupal 7 database directly into Backdrop CMS and it then performs the necessary upgrades (or updates) so that the old Drupal 7 database works in Backdrop CMS. It does so using the `core/update.php` process (which is the same process used when upgrading between minor releases of Backdrop CMS). 
-
-Strictly speaking, one might argue that this module would be better named "D2B Update" or "D2B Upgrade" instead. 
-
 ## What is considered an _Upgrade_ (or _Update_)
 
 Technically speaking, an _upgrade_ or _update_ brings along the entire database from Drupal 7, including any cruft that may no longer be useful. The upgrade/update process then modifies the data in a pre-described fashion to make it compatible with Backdrop, but does not allow for custom changes at this stage in the process (not without writing custom code anyway). Any restructuring or clean-up of your data would need to take place either before or after the upgrade/update process. 
+
+## How the D2B Migrate module works
+
+The D2B Migrate module basically helps you work through the process of deciding which modules and themes your Backdrop CMS site will need and it installs them. It then uses the Backup and Migrate module to import the entire Drupal 7 database directly into Backdrop CMS and it then performs the necessary upgrades (or updates) so that the old Drupal 7 database works in Backdrop CMS. It does so using the `core/update.php` process (which is the same process used when upgrading between minor releases of Backdrop CMS). 
+
+Strictly speaking, and based on the definitions we provided above, one might argue that this module would be better named "D2B Update" or "D2B Upgrade" instead. 
 
 # Conclusions
 
