@@ -20,7 +20,7 @@ The D2B Migrate module basically helps you work through the process of deciding 
 
 Strictly speaking, and based on the definitions we provided above, one might argue that this module would be better named "D2B Update" or "D2B Upgrade" instead. 
 
-# Conclusions
+## Conclusions
 
 - An upgrade or update is theoretically easier to do, but less flexible. 
 - A migration tends to be more complicated, but also much more flexible. The D2B Migrate module is not the right tool for this option.
