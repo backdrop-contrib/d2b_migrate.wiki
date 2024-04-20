@@ -4,7 +4,7 @@ Many people use the terms _migrate_, _upgrade_, and _update_ interchangably, whi
 
 ## What is considered a _Migration_
 
-Most people would consider a _migration_ to be the situation where you have a Drupal 7 database and you also have a fresh Backdrop CMS installation, with a separate database. After building out your new or updated site in Backdrop CMS, you "_migrate_" your data out of the Drupal 7 database and into the new Backdrop CMS database.
+Most people would consider a _migration_ to be the situation where you have a Drupal 7 database and you also have a fresh Backdrop CMS installation, with a separate database. After building out your new or updated site in Backdrop CMS, you can _**selectively**_ "_migrate_" data out of the Drupal 7 database and into the new Backdrop CMS database.
 
 A migration can be a good solution, because:
 - it can allow you to pick and choose the data that you wish to move from the old Drupal 7 site to your new Backdrop CMS site,
